@@ -2,9 +2,6 @@ Welcome to the CrossfitGames_UMG wiki!
 
 # 1. 	Historias de usuario
 
-***
-
-
 ACTORES: 
 o	Participante: Competidor en el torneo
 o	Juez: Jurado calificador y certificador de cada competidor
@@ -25,7 +22,7 @@ I1H03	Juez	Llenar formulario	Ser evaluador
 I1H04	Usuario	Iniciar sesión	Acceder a las funciones de la aplicación
 I1H05	Sistema	Reactivación de cuenta	Ingresar nuevamente a la competencia con sanciones por falla en las clausulas
 
-2.	Épica: Menú de opciones
+### 2.	Épica: Menú de opciones
 Historias:
 ID	Como	Quiero	Para
 I2H01	Participante	Iniciar WOD	Establecer record personal
@@ -34,8 +31,8 @@ I2H03	Participante	Mapa de ubicación	Conocer BOX mas cercano
 I2H04	Participante	Establecer alertas	Aviso de cada actividad
 I2H05	Participante	Pagos 	Pagos de membresía 
 
-II.	TEMA:  Competencia vía web
-1.	Épica: Eliminatoria
+## II.	TEMA:  Competencia vía web
+### 1.	Épica: Eliminatoria
 Historias:
 ID	Como	Quiero	Para
 II1H01	Sistema 	Asignación de Juez	Indicar juez asignado 
@@ -45,7 +42,7 @@ II1H04	Sistema	Selección de finalistas	Escoger al Top 3
 II1H05	Sistema	Verificación de acreditación	Verificar que el participante este matriculado
 II1H06	Sistema	Tabla de posiciones	Indica la posición a nivel mundial y regional
 
-2.	Épica: Formas de pago
+### 2.	Épica: Formas de pago
 Historias:
 ID	Como	Quiero	Para
 II2H01	Participante	Pagar membresía	Iniciar perfil
@@ -54,7 +51,7 @@ II2H03	Participante	Método de pago	Diferentes tarjetas y cuentas de ahorro
 II2H04	Sistema	Confirmación de pago	Consultar fondos y bonos
 II2H05	Participante	Confirmación de participación	Generar contraseña de acceso al evento
 
-3.	Épica: Rutina de competencia
+### 3.	Épica: Rutina de competencia
 Historias:
 ID	Como	Quiero	Para
 II3H01	Participante 	Aviso fin de tiempo	Cambiar a la siguiente rutina
@@ -64,12 +61,7 @@ II3H04	Sistema	Cambio de rutina	Verifica la notación de tiempo del competidor p
 II3H05	Sistema	Anotación en lista de competencia	Se inscribe en el listado mundial en el puesto correspondiente
 
 
-
-
-
-
-
-Tareas de cada Historia de usuario:
+## Tareas de cada Historia de usuario:
 Especificación de cada tarea de acuerdo a las características que se buscan para la correcta administración de los perfiles y eventos solicitados.
 I1H01: crear perfil
 1.	El usuario inicia la pantalla de bienvenida y  solicita creación de perfil el cual debe indicar el tipo de usuario (participante/competidor, juez o Box/gimnasio), luego llenar un formulario.
@@ -109,8 +101,6 @@ II1H01: Asignación de juez
 II1H02: Certificar WOD
 1.	El BOX/Gimnasio ingresara los datos de los WOD realizados en cada etapa a la pantalla de actualización de datos.
 2.	La pantalla de certificación solicitara que los datos concuerden con los entregados por el juez y por el participante.
-
-
 II1H03: Actualización de datos
 1.	Una pantalla de actualización de datos es presentada para que los usuarios rectifiquen datos cuando se actualicen en las posteriores competencias
 2.	Conformación de datos para actualizar.

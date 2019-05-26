@@ -105,57 +105,71 @@ Especificación de cada tarea de acuerdo a las características que se buscan pa
 **I2H05: Pagos**
 1.	Los usuarios verán una pantalla de formulario para ingresar su cuenta de banco, tarjeta o paypal; el sistema confirmara los datos y dará ingreso a la base de datos la transacción, cuando el proceso termine, se entregara al usuario el código de confirmación al evento.
 2.	El sistema rechaza las solicitudes que no completen con el proceso interno tomando el debito monetario en última fase justo antes de la confirmación.
-II1H01: Asignación de juez
+
+**II1H01: Asignación de juez**
 1.	El sistema compara el país y ubicación con los Gimnasios mas cercanos, luego analizará el número de competidores para luego otorgar el juez a cada competidor.
 2.	Al iniciar la pantalla de consulta, se conecta con la base de datos para indicar el nombre del juez y el gimnasio asignado. 
-II1H02: Certificar WOD
+
+**II1H02: Certificar WOD**
 1.	El BOX/Gimnasio ingresara los datos de los WOD realizados en cada etapa a la pantalla de actualización de datos.
 2.	La pantalla de certificación solicitara que los datos concuerden con los entregados por el juez y por el participante.
-II1H03: Actualización de datos
+
+**II1H03: Actualización de datos**
 1.	Una pantalla de actualización de datos es presentada para que los usuarios rectifiquen datos cuando se actualicen en las posteriores competencias
 2.	Conformación de datos para actualizar.
-II1H04: Selección de finalistas
+
+**II1H04: Selección de finalistas**
 1.	Lee la actualización de punteo.
 2.	Presenta la selección de los tres mejores.
-II1H05: Verificación de acreditación
+
+**II1H05: Verificación de acreditación**
 1.	Compara el formulario de acceso con los datos de registro
-II2H01: Pagar Membresía
+
+**II2H01: Pagar Membresía**
 1.	Enviar aviso de pago
 2.	Manejar conexión con bancos
 3.	Formulario de solicitud
-II2H02: Pagar participación
+
+**II2H02: Pagar participación**
 1.	Consultar que cumpla el participante con los requisitos.
 2.	Presentar opciones de pago
-II2H03: Método de pago
+
+**II2H03: Método de pago**
 1.	Consulta disponibilidad de cuenta
 2.	Muestra menú de opciones disponibles en el país
-II2H04: Confirmación de pago
+
+**II2H04: Confirmación de pago**
 1.	Solicitar transferencia de pago 
 2.	Activar el modo disponible en la cuenta del usuario
 3.	Presentar informe de errores en caso de no efectuar la operación.
-II2H05: confirmación de participación
+
+**II2H05: confirmación de participación**
 1.	Presentar contrato de condiciones de servicio
-II2H06: Tabla de posiciones
+
+**II2H06: Tabla de posiciones**
 1.	Indicar la posición a nivel regional
 2.	Indicar la posición a nivel mundial 
 3.	Separar los niveles por posición y categoría
-II3H01: Aviso fin de tiempo
+
+**II3H01: Aviso fin de tiempo**
 1.	Presentar notificación de las horas restantes
 2.	Contabilizar el tiempo restante para enviar notificación
 3.	Enviar notificación por correo.
 
-II3H02: Aviso emergencia
+**II3H02: Aviso emergencia**
 1.	Informar si se pierde conexión con el servidor
 2.	Informar las horas criticas para completar la tarea
 3.	Informar si no ha cargado adecuadamente la pagina
 
-II3H03: Validación
+**II3H03: Validación**
 1.	Compara el resultado con en indicado por el juez
 2.	Indica mensaje de error si no es correcta la comparación
-II3H04: Cambio de rutina
+
+**II3H04: Cambio de rutina**
 1.	Muestra primera rutina
 2.	Espera la confirmación para pasar a siguiente rutina
 3.	Anota el progreso en el sistema sin confirmar
-II3H05: Anotación en lista de competencia
+
+**II3H05: Anotación en lista de competencia**
 1.	Al finalizar cada etapa se ingresa al sistema luego de la confirmación del juez
 2.	Al ingresar una nueva etapa, se actualiza el puesto en la tabla de posiciones

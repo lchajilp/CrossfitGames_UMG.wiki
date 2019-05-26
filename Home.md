@@ -63,17 +63,18 @@ II3H05	Sistema	Anotación en lista de competencia	Se inscribe en el listado mund
 
 ## Tareas de cada Historia de usuario:
 Especificación de cada tarea de acuerdo a las características que se buscan para la correcta administración de los perfiles y eventos solicitados.
-I1H01: crear perfil
+
+**I1H01: crear perfil**
 1.	El usuario inicia la pantalla de bienvenida y  solicita creación de perfil el cual debe indicar el tipo de usuario (participante/competidor, juez o Box/gimnasio), luego llenar un formulario.
 2.	 Envía un correo de confirmación y por ultimo se asigna clave de usuario.  
-I1H02: Llenar formulario
+**I1H02: Llenar formulario**
 1.	El formulario dependerá del rol de cada usuario, competidor será el apodo (nickname), nombre completo, país de origen, nombre del Box (gimnasio)  y fecha de nacimiento.
 2.	En caso de no ser de un país concursante, deberá indicar el país actual y verificar si se encuentra cerca algún gimnasio BOX para participar.
 3.	En caso de los competidores, el formulario incluirá medidas corporales 
-I1H03: Llenar formulario
+**I1H03: Llenar formulario**
 1.	El aspirante a juez ingresa sus datos personales relevantes dentro de un formulario justo después de indicar el tipo de usuario al cual hará su función.
 2.	El juez debe tener credenciales que verifiquen su autenticidad en la cadena BOX.
-I1H04: Iniciar sesión
+**I1H04: Iniciar sesión**
 1.	El usuario ingresa a la página inicial de CrossfitGames-IS, selecciona la opción de iniciar sesión el cual ingresa a una nueva pantalla donde se solicita el numero de usuario o correo y clave de acceso. 
 2.	La página debe presentar la opción de recuperación de cuenta enviando una clave temporal para luego ingresar nueva contraseña.
 I1H05: Reactivación de cuenta
